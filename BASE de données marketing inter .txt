@@ -1,0 +1,16 @@
+id,entreprise,chiffre_affaires_annuel,effectif,secteur_activite,exposition_internationale,type_salon,ville_salon,pays_salon,duree_jours,superficie_m2,cout_stand_euros,cout_equipement_euros,cout_transport_euros,cout_hebergement_euros,cout_promotion_euros,cout_personnel_euros,nb_visiteurs_stand,nb_contacts_qualifies,nb_signatures_contrats,ca_genere_euros,roi_pourcentage,annee
+EXPO001,InnovTech Solutions,2500000,45,Technologie,5,High-Tech,Hannover,Allemagne,5,45,25000,12000,8000,6500,5000,18000,420,85,12,580000,132,2023
+EXPO002,GreenEnergy SARL,1800000,28,Énergie renouvelable,2,Énergie,Hannover,Allemagne,5,30,18000,8000,6000,5500,4000,12000,280,52,8,320000,127,2023
+EXPO003,ModeLuxe SA,5200000,120,Mode,8,Textile,Canton Fair,Chine,7,60,35000,15000,12000,8000,12000,35000,680,145,22,890000,125,2024
+EXPO004,AgriExport France,3200000,55,Agroalimentaire,4,Alimentaire,SIAL Paris,France,4,50,22000,9000,3500,4000,8000,20000,510,98,15,410000,102,2023
+EXPO005,MedTech Innovations,8900000,180,Médical,12,Medical,Medica Düsseldorf,Allemagne,4,80,45000,20000,5000,7000,15000,45000,890,210,35,1250000,168,2024
+EXPO006,DigitalSoft Corp,1500000,22,Logiciel,1,Informatique,Consumer Electronics Show,USA,6,25,15000,5000,18000,9000,6000,15000,190,32,5,185000,94,2023
+EXPO007,HomeDeco Design,2800000,38,Décoration,3,Art de vivre,Maison&Objet,France,5,40,19000,7000,2000,5500,7000,20000,340,67,9,280000,87,2024
+EXPO008,AutoParts France,6700000,210,Automobile,9,Automotive,IAA Munich,Allemagne,6,100,65000,25000,8000,10000,20000,60000,1250,310,48,2100000,190,2023
+EXPO009,BeautyCosmetic,1850000,25,Cosmétique,2,Beauté,Cosmoprof Bologna,Italie,4,35,16000,6000,2500,4800,5000,14000,240,45,6,165000,70,2024
+EXPO010,FoodTaste,4200000,85,Agroalimentaire,6,Alimentaire,Gulfood Dubaï,EAU,5,55,28000,11000,12000,8000,10000,28000,590,112,18,520000,95,2023
+EXPO011,RoboticsFuture,11200000,320,Robotique,15,Industrie 4.0,Hannover,Allemagne,5,120,85000,35000,9000,12000,25000,85000,1850,520,85,3850000,210,2024
+EXPO012,EcoBuild Materials,3100000,48,Construction,4,Bâtiment,BATIMAT,France,5,45,21000,8000,3000,6000,8000,21000,380,78,11,310000,93,2023
+EXPO013,FashionKids,1750000,30,Mode enfant,1,Mode,Canton Fair,Chine,7,32,17000,5000,11000,6000,4000,14000,210,41,6,175000,79,2024
+EXPO014,IndustrialChem,8950000,155,Chimie,10,Chimie,ACHEMA,Allemagne,5,70,48000,18000,7000,9000,12000,40000,720,165,29,980000,116,2023
+EXPO015,StartupConnect,650000,12,Service IT,0,Startup,Vivatech,France,3,20,8000,3000,1500,4000,2000,8000,150,28,4,95000,84,2024
